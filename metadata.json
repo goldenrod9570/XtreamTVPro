@@ -1,0 +1,6 @@
+{
+  "name": "StreamXT",
+  "description": "Ses seviyesi güçlendiricili, Xtream Codes destekli, PiP ve arka planda oynatma özellikli modern IPTV oynatıcı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
